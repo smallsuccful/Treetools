@@ -86,8 +86,8 @@ def categorize_files_by_group(python_directory, java_directory):
 
 
 # 文件路径
-python_directory = r'E:/Code/RUBHUS/CloneDetectionSrc/AtP'
-java_directory = r'E:/Code/RUBHUS/CloneDetectionSrc/AtJ'
+python_directory = r'E:/Code/CloneDetectionSrc/AtP'
+java_directory = r'E:/Code/CloneDetectionSrc/AtJ'
 
 # 分类文件内容
 file_contents = categorize_files_by_group(python_directory, java_directory)
